@@ -1,0 +1,10 @@
+# Direct dependencies from source imports. Versions have not been pinned.
+torch
+numpy
+tfrecord
+pytorch-msssim
+scikit-learn
+scikit-image
+matplotlib
+pandas
+tqdm
